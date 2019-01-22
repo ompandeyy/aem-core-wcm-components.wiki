@@ -25,7 +25,7 @@ The URLs to which the `AdaptiveImageServlet` is bound have the following pattern
   * `<quality>` defines the image quality for JPEGs (0 lowest quality / size to 100 highest quality / size). Default value is 82.
   * `<width>` defines the client requested width, which is compared against the widths defined by an image's content policy configuration. When this selector is not present, the servlet will resize images to the default resize width, without overscaling.
   * `<timestamp>` defines the last modification date of the currently rendered Image Component; when this suffix is missing or not the expected value, the servlet will redirect the request to the correct URL.
-  * `<filename>` defines the name of the requested image. White spaces and underscores replaced with hyphen. This name is usually the title of the image in DAM, in case the title is missing, image name is fetched from DAM. If this suffix is missing, the servlet will redirect to the correct URL with timestamp.
+  * `<filename>` defines the name of the requested image. White spaces and underscores replaced with hyphen. This would be the name of the image extracted from fileReference path. If this value is missing, the servlet will redirect to the correct URL with timestamp.
 
 ## Operations
 The following operations, listed in the order in which they're actually applied, can be executed on an image:
